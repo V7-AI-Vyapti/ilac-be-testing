@@ -1,0 +1,432 @@
+[
+    {
+        "configured_tool_name": "import_schemes",
+        "description": "Load schemes.csv into the welfare scheme catalog.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_schemes_trigger",
+            "api_endpoint_path": "/files/ingest/import-schemes",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "scheme",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "scheme"
+        }
+    },
+    {
+        "configured_tool_name": "import_job_roles",
+        "description": "Load job_roles.csv into the job role catalog.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_job_roles_trigger",
+            "api_endpoint_path": "/files/ingest/import-job-roles",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "job_role",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "job_role"
+        }
+    },
+    {
+        "configured_tool_name": "import_workers",
+        "description": "Load workers.csv. matched_worker_id is 0 when there is no duplicate.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_workers_trigger",
+            "api_endpoint_path": "/files/ingest/import-workers",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker"
+        }
+    },
+    {
+        "configured_tool_name": "import_dependents",
+        "description": "Load dependents.csv. worker_id is the row order of workers.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_dependents_trigger",
+            "api_endpoint_path": "/files/ingest/import-dependents",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "dependent"
+        }
+    },
+    {
+        "configured_tool_name": "import_bocw_register",
+        "description": "Load bocw_register.csv into the dummy Board register.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_bocw_register_trigger",
+            "api_endpoint_path": "/files/ingest/import-bocw-register",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "bocw_register",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "bocw_register"
+        }
+    },
+    {
+        "configured_tool_name": "import_worksites",
+        "description": "Load worksites.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_worksites_trigger",
+            "api_endpoint_path": "/files/ingest/import-worksites",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worksite",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worksite"
+        }
+    },
+    {
+        "configured_tool_name": "import_employer_demands",
+        "description": "Load employer_demands.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_employer_demands_trigger",
+            "api_endpoint_path": "/files/ingest/import-employer-demands",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "employer_demand",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "employer_demand"
+        }
+    },
+    {
+        "configured_tool_name": "import_job_melas",
+        "description": "Load job_melas.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_job_melas_trigger",
+            "api_endpoint_path": "/files/ingest/import-job-melas",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "job_mela",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "job_mela"
+        }
+    },
+    {
+        "configured_tool_name": "import_qualifications",
+        "description": "Load qualifications.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_qualifications_trigger",
+            "api_endpoint_path": "/files/ingest/import-qualifications",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "qualification",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "qualification"
+        }
+    },
+    {
+        "configured_tool_name": "import_skill_links",
+        "description": "Load skill_links.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_skill_links_trigger",
+            "api_endpoint_path": "/files/ingest/import-skill-links",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "skill_link",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "skill_link"
+        }
+    },
+    {
+        "configured_tool_name": "import_mis_workers",
+        "description": "Load mis_workers.csv for the MIS dashboards.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_mis_workers_trigger",
+            "api_endpoint_path": "/files/ingest/import-mis-workers",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker"
+        }
+    },
+    {
+        "configured_tool_name": "import_mis_dependents",
+        "description": "Load mis_dependents.csv for MIS family counts.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_mis_dependents_trigger",
+            "api_endpoint_path": "/files/ingest/import-mis-dependents",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "dependent"
+        }
+    },
+    {
+        "configured_tool_name": "import_mis_referrals",
+        "description": "Load mis_referrals.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_mis_referrals_trigger",
+            "api_endpoint_path": "/files/ingest/import-mis-referrals",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "referral",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "referral"
+        }
+    },
+    {
+        "configured_tool_name": "import_mis_placements",
+        "description": "Load mis_placements.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_mis_placements_trigger",
+            "api_endpoint_path": "/files/ingest/import-mis-placements",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "placement",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "placement"
+        }
+    },
+    {
+        "configured_tool_name": "import_mis_counselling",
+        "description": "Load mis_counselling.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_mis_counselling_trigger",
+            "api_endpoint_path": "/files/ingest/import-mis-counselling",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "counselling",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "counselling"
+        }
+    },
+    {
+        "configured_tool_name": "import_bocw_enrolments",
+        "description": "Load bocw_enrolments.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_bocw_enrolments_trigger",
+            "api_endpoint_path": "/files/ingest/import-bocw-enrolments",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "bocw_enrolment",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "bocw_enrolment"
+        }
+    },
+    {
+        "configured_tool_name": "import_audit_log",
+        "description": "Load audit_log.csv.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_audit_log_trigger",
+            "api_endpoint_path": "/files/ingest/import-audit-log",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "audit_log",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "audit_log"
+        }
+    },
+    {
+        "configured_tool_name": "import_assessment_batches",
+        "description": "Load assessment_batches.csv. Days stay empty until a schedule is proposed.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_assessment_batches_trigger",
+            "api_endpoint_path": "/files/ingest/import-assessment-batches",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "assessment_batch",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "assessment_batch"
+        }
+    },
+    {
+        "configured_tool_name": "import_journeys",
+        "description": "Load journeys.csv into the journey catalog.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_journeys_trigger",
+            "api_endpoint_path": "/files/ingest/import-journeys",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "journey",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "journey"
+        }
+    },
+    {
+        "configured_tool_name": "import_journey_steps",
+        "description": "Load journey_steps.csv. form_key matches a Form Studio form when the step has fields.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_journey_steps_trigger",
+            "api_endpoint_path": "/files/ingest/import-journey-steps",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "journey_step",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "journey_step"
+        }
+    },
+    {
+        "configured_tool_name": "import_staff_assignments",
+        "description": "Load staff_assignments.csv into the assignment catalog.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_staff_assignments_trigger",
+            "api_endpoint_path": "/files/ingest/import-staff-assignments",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "staff_assignment",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "staff_assignment"
+        }
+    },
+    {
+        "configured_tool_name": "import_worker_documents",
+        "description": "Load worker_documents.csv into worker documents.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_worker_documents_trigger",
+            "api_endpoint_path": "/files/ingest/import-worker-documents",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_document",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker_document"
+        }
+    },
+    {
+        "configured_tool_name": "import_worker_messages",
+        "description": "Load worker_messages.csv into worker messages.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_worker_messages_trigger",
+            "api_endpoint_path": "/files/ingest/import-worker-messages",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_message",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker_message"
+        }
+    },
+    {
+        "configured_tool_name": "import_worker_updates",
+        "description": "Load worker_updates.csv into worker updates.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_worker_updates_trigger",
+            "api_endpoint_path": "/files/ingest/import-worker-updates",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_update",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker_update"
+        }
+    },
+    {
+        "configured_tool_name": "import_privacy_choices",
+        "description": "Load privacy_choices.csv into privacy choices.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_privacy_choices_trigger",
+            "api_endpoint_path": "/files/ingest/import-privacy-choices",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "privacy_choice",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "privacy_choice"
+        }
+    },
+    {
+        "configured_tool_name": "excel_to_csv_xls",
+        "description": "Convert XLS workbook to CSV",
+        "tool_type_name": "file_management",
+        "api_endpoint": {
+            "api_endpoint_name": "excel_to_csv_xls_trigger",
+            "api_endpoint_path": "/files/:fileId/tools/excel-to-csv",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "source_file_format_name": "XLS"
+        }
+    },
+    {
+        "configured_tool_name": "excel_to_csv_xlsx",
+        "description": "Convert XLSX workbook to CSV",
+        "tool_type_name": "file_management",
+        "api_endpoint": {
+            "api_endpoint_name": "excel_to_csv_xlsx_trigger",
+            "api_endpoint_path": "/files/:fileId/tools/excel-to-csv",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "source_file_format_name": "XLSX"
+        }
+    }
+]

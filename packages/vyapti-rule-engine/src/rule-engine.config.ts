@@ -1,0 +1,35 @@
+const ENGINE_ROUTE_PATHS = {
+    PACKS: 'packs',
+    PACK_BY_CODE: 'packs/:packCode',
+    PACK_PUBLISH: 'packs/:packCode/publish',
+    PACK_ARCHIVE: 'packs/:packCode/archive',
+    PACK_VALIDATE: 'packs/:packCode/validate',
+    PACK_VALIDATE_FIX: 'packs/:packCode/validate/fix',
+    PACK_FACTS: 'packs/:packCode/facts',
+    PACK_FACTS_SYNC: 'packs/:packCode/facts/sync',
+    PACK_RULES: 'packs/:packCode/rules',
+    PACK_PLAYGROUND: 'packs/:packCode/playground',
+    PACK_SCENARIOS: 'packs/:packCode/scenarios',
+    PACK_SCENARIOS_RUN: 'packs/:packCode/scenarios/run',
+    RULE_BY_ID: 'rules/:ruleId',
+    RULE_REMOVE: 'rules/:ruleId/remove',
+    SCOPE_STEP_RULES: 'scopes/:scopeKey/steps/:scopeStep/rules',
+    RUNS: 'runs',
+    RUN_BY_ID: 'runs/:runId',
+    RUN_FACTS: 'runs/:runId/facts/:factKey',
+    RUN_RECOMMENDATIONS: 'runs/:runId/recommendations',
+    RUN_TRACE: 'runs/:runId/trace',
+    RUN_TRACE_FACT: 'runs/:runId/trace/facts/:factKey',
+    RUN_TRACE_RECOMMENDATION: 'runs/:runId/trace/recommendations/:code',
+    RUN_VERIFY: 'runs/:runId/verify',
+    RUNTIME_RUN: 'runtime/scopes/:scopeKey/steps/:scopeStep/run',
+    RUNTIME_STEP_RECOMMENDATIONS:
+        'runtime/scopes/:scopeKey/steps/:scopeStep/recommendations',
+    RUNTIME_SCOPE_RECOMMENDATIONS: 'runtime/scopes/:scopeKey/recommendations',
+    RUNTIME_STEP_LATEST: 'runtime/scopes/:scopeKey/steps/:scopeStep/runs/latest',
+    RUNTIME_SCOPE_LATEST: 'runtime/scopes/:scopeKey/runs/latest',
+    RUNTIME_STEP_LATEST_TRACE:
+        'runtime/scopes/:scopeKey/steps/:scopeStep/runs/latest/trace',
+} as const;
+
+export { ENGINE_ROUTE_PATHS };

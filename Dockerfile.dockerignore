@@ -1,0 +1,31 @@
+# Deploy build for ilac-be-testing.
+# Takes precedence over repo-root .dockerignore, which excludes all of generated/*.
+
+node_modules
+.pnpm-store
+.turbo
+dist
+build
+.env
+.env.*
+.git
+.gitignore
+
+# Keep other runtime-generated apps out of the build context.
+generated/*
+!generated/ilac-be-testing/
+!generated/ilac-be-testing/**
+
+# Exclude heavy artifacts inside generated projects.
+generated/**/node_modules
+generated/**/dist
+generated/**/.turbo
+generated/**/tmp
+
+# Local knowledge graph and docs stay out of every image build.
+graphify-out
+**/graphify-out
+**/graphify-out/**
+docs
+**/docs
+**/docs/**

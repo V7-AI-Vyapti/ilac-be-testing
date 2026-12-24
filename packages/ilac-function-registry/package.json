@@ -1,0 +1,35 @@
+{
+    "name": "@vyapti/ilac-function-registry",
+    "version": "1.0.0",
+    "description": "Digital ILAC functions for Vyapti configure-tools",
+    "private": true,
+    "license": "UNLICENSED",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "clean": "rm -rf dist"
+    },
+    "dependencies": {
+        "@vyapti/core": "workspace:*",
+        "@vyapti/decision-engines": "workspace:*",
+        "@vyapti/rule-engine": "workspace:*",
+        "bcryptjs": "^2.4.3",
+        "typeorm": "^0.3.28"
+    },
+    "devDependencies": {
+        "@types/bcryptjs": "^2.4.6",
+        "@types/node": "^22.10.7",
+        "typescript": "^5.7.3"
+    }
+}

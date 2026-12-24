@@ -1,0 +1,2417 @@
+[
+    {
+        "entity_name": "scheme",
+        "description": "Welfare scheme a household can be matched to from the baseline.",
+        "fields": [
+            {
+                "field_name": "scheme_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheme_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "description",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "department",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheme_owner",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheme_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "job_role",
+        "description": "Job role a worker can pick during enrolment.",
+        "fields": [
+            {
+                "field_name": "job_role_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "job_role_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "description",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "bocw_register",
+        "description": "Dummy Board register used to check a BOCW number during the demo.",
+        "fields": [
+            {
+                "field_name": "bocw_register_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_registration_no",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "phone",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker",
+        "description": "Registered worker. Household baseline, intake, duplicate link, and plan sit on this row.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "phone",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "date_of_birth",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "gender",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "age",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "state",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "training_centre",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "address",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "location",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_registration_no",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_registration_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_state",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "education",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar_number",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar_last4",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "father_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "candidate_photo",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar_photo",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "house_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "monthly_income",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "ration_card",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bank_account",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "children_in_school",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "health_cover",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "migration",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "intake_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "work_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "provisional_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "plan",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "plan_otp",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "matched_worker_id",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "duplicate_reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar_ekyc_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_verify_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bank_check_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "lang",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "uan",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "experience",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "preferred_area",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "work_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nominee",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "dependent",
+        "description": "Family member of a worker.",
+        "fields": [
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "relationship",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "age",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "education",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "occupation",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "is_dependant",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "is_widow",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "has_pension",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "school",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "gender",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "date_of_birth",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worksite",
+        "description": "A site the field staff visit.",
+        "fields": [
+            {
+                "field_name": "worksite_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worksite_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "contractor",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "licence",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "in_charge",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "facilities",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "last_visit",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "field_visit",
+        "description": "A visit or attendance saved on the phone and matched on client id.",
+        "fields": [
+            {
+                "field_name": "field_visit_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "worksite_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worksite",
+                    "join_column": "worksite_id"
+                }
+            },
+            {
+                "field_name": "client_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "visit_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "note",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "attendance",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "phone_attendance",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "source",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "captured_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sync_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "conflict_rule",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "conflict_result",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "audit_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "referral",
+        "description": "One welfare referral. Gap, reply, due time, fallback, and closure sit on this row.",
+        "fields": [
+            {
+                "field_name": "referral_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "dependent_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheme_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "referral_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "deficiency",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "acknowledgement",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "clock_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "opened_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "due_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "fallback",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "closure",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "decision",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "receipt_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "employer_demand",
+        "description": "Open posts an employer wants filled.",
+        "fields": [
+            {
+                "field_name": "employer_demand_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "demand_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "employer",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worksite",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "positions",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "filled",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "wage",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "job_mela",
+        "description": "A job fair workers can attend.",
+        "fields": [
+            {
+                "field_name": "job_mela_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "mela_date",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "place",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "address",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "employer_count",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "lng",
+                "field_data_type": "Decimal",
+                "attributes": {}
+            },
+            {
+                "field_name": "lat",
+                "field_data_type": "Decimal",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "placement",
+        "description": "Mela signup, offer, training, and both trip checks on one row.",
+        "fields": [
+            {
+                "field_name": "placement_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "job_mela_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "job_mela",
+                    "join_column": "job_mela_id"
+                }
+            },
+            {
+                "field_name": "token",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "preferred_employers",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "role",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "wage",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worksite",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "training",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trip_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trip_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "outward_count",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "return_count",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "manifest_count",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "reconciled",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "offer_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "decline_reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "seat_booked",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "qualification",
+        "description": "A skill level in the pathway catalogue.",
+        "fields": [
+            {
+                "field_name": "qualification_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "qualification_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "skill_link",
+        "description": "One step from one qualification to the next, in weeks.",
+        "fields": [
+            {
+                "field_name": "skill_link_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "method",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "to_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "from_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "weeks",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "counselling",
+        "description": "One counselling case. Session, referral, milestones, and outcome sit on this row.",
+        "fields": [
+            {
+                "field_name": "counselling_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent",
+                    "join_column": "dependent_id"
+                }
+            },
+            {
+                "field_name": "counsellor_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "notes",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "chosen_path",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "referral_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "milestones",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "follow_up",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "outcome",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "recommended_path",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "recommended_weeks",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "session_mode",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "ilac_centre",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "case_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "referred_by",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "parent_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "parent_phone",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "session_date",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "session_time",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "interests",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "constraints",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sms_text",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "vocational_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "vocational_institute",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "vocational_course",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "admission_window",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "seat_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "board_support",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "documents",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "preferred_days",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "preferred_slots",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "preferred_mode",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "from_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "to_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "report",
+        "description": "A saved summary or query, with the count, the denominator, and the as-of time.",
+        "fields": [
+            {
+                "field_name": "report_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scope",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "filter",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "numerator",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "denominator",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "as_of",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "result_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "audit_log",
+        "description": "A saved audit line for a demo action.",
+        "fields": [
+            {
+                "field_name": "audit_log_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "audit_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "actor",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "role",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "action",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "record_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "record_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "detail",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "result",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "happened_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "bocw_enrolment",
+        "description": "A Field Staff referral for registration on the AP BOCW portal.",
+        "fields": [
+            {
+                "field_name": "bocw_enrolment_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "enrolment_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "mobile",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "staff_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "referred_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "documents",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "days_open",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "bocw_no",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "assessment_batch",
+        "description": "One assessment batch. Limits are stored here. The day is filled by the schedule.",
+        "fields": [
+            {
+                "field_name": "assessment_batch_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "batch_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "assessor",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "allowed_days",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "after_batch",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheduled_day",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "schedule_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "conflict_note",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "journey",
+        "description": "One Digital ILAC demo journey from the HTML script.",
+        "fields": [
+            {
+                "field_name": "journey_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "story",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "journey_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "role",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sort_order",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "journey_step",
+        "description": "One screen in a journey. form_key is the Form Studio form for that step, when the screen collects answers.",
+        "fields": [
+            {
+                "field_name": "journey_step_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "journey_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "step_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "screen_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "form_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sort_order",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "staff_assignment",
+        "description": "One Digital ILAC assignment a field officer can open on Home.",
+        "fields": [
+            {
+                "field_name": "staff_assignment_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "assignment_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "project_label",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_target",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "household_target",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "family_target",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "consent_record",
+        "description": "Worker consent for ILAC registration or scheme referrals.",
+        "fields": [
+            {
+                "field_name": "consent_record_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "consent_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "method",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "channel",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "approved_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reference",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "consent_given",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "ref_pick",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "referral_ask",
+        "description": "A worker request that Field Staff raise a scheme referral.",
+        "fields": [
+            {
+                "field_name": "referral_ask_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "scheme_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "scheme_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "ask_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "note",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "family_member_request",
+        "description": "A worker request to add a household member.",
+        "fields": [
+            {
+                "field_name": "family_member_request_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "request_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "relationship",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "gender",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "dob",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "occupation",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "education",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "note",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "family_visit_request",
+        "description": "A worker request for a Field Staff visit.",
+        "fields": [
+            {
+                "field_name": "family_visit_request_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "request_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "note",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            }
+        ]
+    },
+    {
+        "entity_name": "profile_correction",
+        "description": "A worker request to correct profile details.",
+        "fields": [
+            {
+                "field_name": "profile_correction_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "correction_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "field",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "value",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "previous_value",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "changes_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_availability",
+        "description": "Days and times a worker can take a counselling call.",
+        "fields": [
+            {
+                "field_name": "worker_availability_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "mode",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "slots",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "days",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "note",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            }
+        ]
+    },
+    {
+        "entity_name": "counselling_change",
+        "description": "A worker request to change or withdraw a counselling session.",
+        "fields": [
+            {
+                "field_name": "counselling_change_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "action",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "change_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "mode",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "centre",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "when_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "message",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "job_interest",
+        "description": "A worker interest mark on one job.",
+        "fields": [
+            {
+                "field_name": "job_interest_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "interest_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "job_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            }
+        ]
+    },
+    {
+        "entity_name": "grievance",
+        "description": "A worker grievance.",
+        "fields": [
+            {
+                "field_name": "grievance_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "grievance_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "category",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "category_key",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "detail",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "related_request_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "attachment_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "attachment_type",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "attachment_size",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "accident_report",
+        "description": "A worker accident report and relief claim.",
+        "fields": [
+            {
+                "field_name": "accident_report_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "accident_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "who",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "place",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "hospital",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "schemes",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "detail",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_document",
+        "description": "A document issued to the worker.",
+        "fields": [
+            {
+                "field_name": "worker_document_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "document_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "body",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "file_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "related_record_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "related_record",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_message",
+        "description": "An SMS or WhatsApp message sent to the worker.",
+        "fields": [
+            {
+                "field_name": "worker_message_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "message_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "channel",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "body",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "body_te",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "read_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "link",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "link_target",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "quick_actions",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_update",
+        "description": "An updates-feed row for the worker.",
+        "fields": [
+            {
+                "field_name": "worker_update_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "update_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "body",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "seen_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "destination",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "destination_arg",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "privacy_choice",
+        "description": "Worker SMS, WhatsApp, and sharing choices.",
+        "fields": [
+            {
+                "field_name": "privacy_choice_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "sms",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "wa",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "share",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "withdrawn",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "lang",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "counsellor_availability",
+        "description": "Weekly counselling slots and date exceptions for one counsellor.",
+        "fields": [
+            {
+                "field_name": "counsellor_availability_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "counsellor_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "counsellor_district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "weekly_slots",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "unavailable_dates",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "modes",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "centres",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "counselling_schedule_config",
+        "description": "Admin week and slot map for counselling CSP.",
+        "fields": [
+            {
+                "field_name": "counselling_schedule_config_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "configuration_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "week_start",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "week_end",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "default_capacity",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "owner_limit_per_value",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "value_order",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "slot_map",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "counselling_schedule_run",
+        "description": "One CSP proposal for open counselling cases.",
+        "fields": [
+            {
+                "field_name": "counselling_schedule_run_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "configuration_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "week_start",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "run_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "feasible",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "assignment_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sessions_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reasons_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "conflicts_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "relaxation_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "payload_json",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "reject_reason",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "pathway_start_rule",
+        "description": "Maps candidate facts to a start qualification.",
+        "fields": [
+            {
+                "field_name": "pathway_start_rule_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "candidate_kind",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "from_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "education",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "pathway_goal_rule",
+        "description": "Maps a candidate interest to a goal qualification.",
+        "fields": [
+            {
+                "field_name": "pathway_goal_rule_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "interest",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "to_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "referral_clock_config",
+        "description": "Admin target days for a scheme referral, and the due-soon window.",
+        "fields": [
+            {
+                "field_name": "referral_clock_config_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "updated_by",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "updated_at",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "due_soon_days",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "resolve_in_days",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    }
+]

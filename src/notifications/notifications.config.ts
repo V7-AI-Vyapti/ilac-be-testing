@@ -1,0 +1,5 @@
+const GENERATED_NOTIFICATIONS_CONFIG = {
+    ROUTE_PREFIX: 'notifications',
+} as const;
+
+export { GENERATED_NOTIFICATIONS_CONFIG };
